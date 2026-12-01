@@ -1014,3 +1014,8 @@ time,kind,platform,market,side,shares,avg_price,fee,cash_flow,cash_after,note
 2026-12-01T03:47:02Z,BUY,kalshi,KXXRP-26DEC0117-B0.9499500,no,3,0.7000,0.05,-2.1500,17.00602,
 2026-12-01T09:47:22Z,BUY,polymarket,7314362,yes,16,0.34,0.25133,-5.69133,11.31469,
 2026-12-01T10:47:21Z,BUY,kalshi,KXBTCD-26DEC0117-T63499.99,no,3,0.9500,0.01,-2.8600,8.45469,
+2026-12-01T17:47:12Z,SETTLE,polymarket,7314462,yes,5,1,0,5,13.45469,ergebnis=yes
+2026-12-01T17:47:12Z,SETTLE,polymarket,7314414,no,19,1,0,19,32.45469,ergebnis=no
+2026-12-01T17:47:12Z,SETTLE,polymarket,7314298,no,5,1,0,5,37.45469,ergebnis=no
+2026-12-01T17:47:12Z,SETTLE,polymarket,7314407,yes,28,1,0,28,65.45469,ergebnis=yes
+2026-12-01T17:47:12Z,SETTLE,polymarket,7314362,yes,16,1,0,16,81.45469,ergebnis=yes
