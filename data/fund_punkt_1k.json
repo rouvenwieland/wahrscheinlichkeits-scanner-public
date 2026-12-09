@@ -1,7 +1,7 @@
 {
  "name": "punkt_1k",
  "start": "1000",
- "cash": "62.16255",
+ "cash": "28.94255",
  "positions": {
   "kalshi:KXBTCY-27JAN0100-B97500": {
    "platform": "kalshi",
@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.999000"
+   "mark": "0.998000"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.007000"
+   "mark": "0.009000"
   },
   "kalshi:KXETHY-27JAN0100-B3375": {
    "platform": "kalshi",
@@ -101,7 +101,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.996343"
+   "mark": "0.992000"
   },
   "kalshi:KXETHY-27JAN0100-B2125": {
    "platform": "kalshi",
@@ -121,7 +121,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.015000"
+   "mark": "0.023000"
   },
   "kalshi:KXETHY-27JAN0100-B1875": {
    "platform": "kalshi",
@@ -141,7 +141,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.069000"
+   "mark": "0.079000"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -161,7 +161,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.252000"
+   "mark": "0.269000"
   },
   "kalshi:KXBTCY-27JAN0100-B62500": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.042000"
+   "mark": "0.046000"
   },
   "kalshi:KXETHY-27JAN0100-B2875": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.104000"
+   "mark": "0.107000"
   },
   "kalshi:KXBTCY-27JAN0100-B67500": {
    "platform": "kalshi",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.196000"
+   "mark": "0.213000"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.340000"
+   "mark": "0.450000"
   },
   "kalshi:KXSOLD-26DEC1117-T58.9999": {
    "platform": "kalshi",
@@ -341,7 +341,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.403483"
+   "mark": "0.350004"
   },
   "kalshi:KXSOLE-26DEC1117-B58": {
    "platform": "kalshi",
@@ -381,7 +381,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.050000"
+   "mark": "0.080000"
   },
   "kalshi:KXSOLD-26DEC1117-T67.9999": {
    "platform": "kalshi",
@@ -401,7 +401,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.020000"
+   "mark": "0.030000"
   },
   "kalshi:KXSOLD-26DEC1117-T44.9999": {
    "platform": "kalshi",
@@ -441,7 +441,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.760000"
+   "mark": "0.800000"
   },
   "kalshi:KXXRP-26DEC1117-B0.7499500": {
    "platform": "kalshi",
@@ -461,7 +461,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.780000"
+   "mark": "0.830000"
   },
   "kalshi:KXSOLD-26DEC1117-T59.9999": {
    "platform": "kalshi",
@@ -481,7 +481,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.490000"
+   "mark": "0.400000"
   },
   "polymarket:7611471": {
    "platform": "polymarket",
@@ -521,7 +521,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.591667"
+   "mark": "0.641667"
   },
   "polymarket:7580480": {
    "platform": "polymarket",
@@ -541,7 +541,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.940000"
+   "mark": "0.910000"
   },
   "kalshi:KXXRPD-26DEC0917-T0.7399": {
    "platform": "kalshi",
@@ -561,7 +561,87 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.050000"
+   "mark": "0.032857"
+  },
+  "kalshi:KXSOLD-26DEC0917-T61.9999": {
+   "platform": "kalshi",
+   "market_id": "KXSOLD-26DEC0917-T61.9999",
+   "ticker": "KXSOLD-26DEC0917-T61.9999",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "9",
+   "cost": "7.1300",
+   "threshold": 61.9999,
+   "settle_time": "2026-12-09T22:00:00Z",
+   "asset": "SOL",
+   "direction": "above",
+   "lower": 61.9999,
+   "upper": null,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.770000"
+  },
+  "kalshi:KXXRPD-26DEC0917-T0.8599": {
+   "platform": "kalshi",
+   "market_id": "KXXRPD-26DEC0917-T0.8599",
+   "ticker": "KXXRPD-26DEC0917-T0.8599",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "10",
+   "cost": "9.7300",
+   "threshold": 0.8599,
+   "settle_time": "2026-12-09T22:00:00Z",
+   "asset": "XRP",
+   "direction": "above",
+   "lower": 0.8599,
+   "upper": null,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.939000"
+  },
+  "kalshi:KXXRPD-26DEC0917-T0.8399": {
+   "platform": "kalshi",
+   "market_id": "KXXRPD-26DEC0917-T0.8399",
+   "ticker": "KXXRPD-26DEC0917-T0.8399",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "16",
+   "cost": "14.6600",
+   "threshold": 0.8399,
+   "settle_time": "2026-12-09T22:00:00Z",
+   "asset": "XRP",
+   "direction": "above",
+   "lower": 0.8399,
+   "upper": null,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.860000"
+  },
+  "kalshi:KXXRP-26DEC0917-B0.8099500": {
+   "platform": "kalshi",
+   "market_id": "KXXRP-26DEC0917-B0.8099500",
+   "ticker": "KXXRP-26DEC0917-B0.8099500",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "7",
+   "cost": "1.7000",
+   "threshold": 0.8,
+   "settle_time": "2026-12-09T22:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.8,
+   "upper": 0.8199,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.180000"
   }
  }
 }
