@@ -1,7 +1,7 @@
 {
  "name": "punkt_10k",
  "start": "10000",
- "cash": "9.62734",
+ "cash": "462.62734",
  "positions": {
   "kalshi:KXBTCY-27JAN0100-B97500": {
    "platform": "kalshi",
@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.998000"
+   "mark": "0.997193"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.003973"
+   "mark": "0.003728"
   },
   "kalshi:KXBTCY-27JAN0100-B72500": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.008248"
+   "mark": "0.013381"
   },
   "kalshi:KXETHY-27JAN0100-B3375": {
    "platform": "kalshi",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.995885"
+   "mark": "0.995001"
   },
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -101,7 +101,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.995378"
+   "mark": "0.996931"
   },
   "kalshi:KXETHY-27JAN0100-B2125": {
    "platform": "kalshi",
@@ -121,7 +121,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.027000"
+   "mark": "0.026000"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -161,7 +161,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.004000"
+   "mark": "0.004803"
   },
   "kalshi:KXETHY-27JAN0100-B1875": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.123683"
+   "mark": "0.129000"
   },
   "kalshi:KXBTCY-27JAN0100-B92500": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.654545"
+   "mark": "0.670000"
   },
   "kalshi:KXSOLD-26DEC1117-T58.9999": {
    "platform": "kalshi",
@@ -261,7 +261,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.189117"
+   "mark": "0.160631"
   },
   "kalshi:KXSOLE-26DEC1117-B58": {
    "platform": "kalshi",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.010000"
+   "mark": "0.020000"
   },
   "kalshi:KXSOLE-26DEC1117-B59": {
    "platform": "kalshi",
@@ -301,7 +301,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.050000"
+   "mark": "0.020000"
   },
   "kalshi:KXSOLD26-27JAN0100-T49.99": {
    "platform": "kalshi",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.810008"
+   "mark": "0.828333"
   },
   "kalshi:KXSOLD-26DEC1117-T62.9999": {
    "platform": "kalshi",
@@ -341,7 +341,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.590000"
+   "mark": "0.510000"
   },
   "kalshi:KXSOLD-26DEC1117-T66.9999": {
    "platform": "kalshi",
@@ -361,7 +361,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.850000"
+   "mark": "0.810000"
   },
   "kalshi:KXSOLD-26DEC1117-T65.9999": {
    "platform": "kalshi",
@@ -381,7 +381,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.830000"
+   "mark": "0.820000"
   },
   "kalshi:KXSOLD-26DEC1117-T50.9999": {
    "platform": "kalshi",
@@ -421,7 +421,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.405380"
+   "mark": "0.851462"
   },
   "kalshi:KXXRPD-26DEC1117-T0.7199": {
    "platform": "kalshi",
@@ -481,7 +481,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.830000"
+   "mark": "0.850000"
   },
   "kalshi:KXSOLD-26DEC1117-T57.9999": {
    "platform": "kalshi",
@@ -501,7 +501,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.101922"
+   "mark": "0.101900"
   },
   "kalshi:KXXRP-26DEC1117-B0.7499500": {
    "platform": "kalshi",
@@ -521,7 +521,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.850000"
+   "mark": "0.870000"
   },
   "kalshi:KXSOLD-26DEC1117-T59.9999": {
    "platform": "kalshi",
@@ -541,7 +541,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.230706"
+   "mark": "0.200706"
   },
   "kalshi:KXSOLD-26DEC1117-T51.9999": {
    "platform": "kalshi",
@@ -621,7 +621,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.780000"
+   "mark": "0.803788"
   },
   "polymarket:7580449": {
    "platform": "polymarket",
@@ -641,7 +641,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.955000"
+   "mark": "0.949000"
   },
   "polymarket:7660161": {
    "platform": "polymarket",
@@ -661,7 +661,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.610000"
+   "mark": "0.628520"
   },
   "polymarket:7580480": {
    "platform": "polymarket",
@@ -681,87 +681,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.920000"
-  },
-  "kalshi:KXXRPD-26DEC0917-T0.7399": {
-   "platform": "kalshi",
-   "market_id": "KXXRPD-26DEC0917-T0.7399",
-   "ticker": "KXXRPD-26DEC0917-T0.7399",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "35",
-   "cost": "2.6100",
-   "threshold": 0.7399,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "XRP",
-   "direction": "above",
-   "lower": 0.7399,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.010000"
-  },
-  "kalshi:KXSOLD-26DEC0917-T61.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-26DEC0917-T61.9999",
-   "ticker": "KXSOLD-26DEC0917-T61.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "9",
-   "cost": "7.1300",
-   "threshold": 61.9999,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 61.9999,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.270000"
-  },
-  "kalshi:KXXRPD-26DEC0917-T0.8599": {
-   "platform": "kalshi",
-   "market_id": "KXXRPD-26DEC0917-T0.8599",
-   "ticker": "KXXRPD-26DEC0917-T0.8599",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "10",
-   "cost": "9.7300",
-   "threshold": 0.8599,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "XRP",
-   "direction": "above",
-   "lower": 0.8599,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
-  },
-  "kalshi:KXXRPD-26DEC0917-T0.8399": {
-   "platform": "kalshi",
-   "market_id": "KXXRPD-26DEC0917-T0.8399",
-   "ticker": "KXXRPD-26DEC0917-T0.8399",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "30",
-   "cost": "27.4800",
-   "threshold": 0.8399,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "XRP",
-   "direction": "above",
-   "lower": 0.8399,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
+   "mark": "0.909150"
   },
   "kalshi:KXXRPD-26DEC1117-T0.8199": {
    "platform": "kalshi",
@@ -781,67 +701,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.400000"
-  },
-  "kalshi:KXXRP-26DEC0917-B0.8099500": {
-   "platform": "kalshi",
-   "market_id": "KXXRP-26DEC0917-B0.8099500",
-   "ticker": "KXXRP-26DEC0917-B0.8099500",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "10",
-   "cost": "2.4300",
-   "threshold": 0.8,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "XRP",
-   "direction": "range",
-   "lower": 0.8,
-   "upper": 0.8199,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.844000"
-  },
-  "kalshi:KXXRP-26DEC0917-B0.7899500": {
-   "platform": "kalshi",
-   "market_id": "KXXRP-26DEC0917-B0.7899500",
-   "ticker": "KXXRP-26DEC0917-B0.7899500",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "415",
-   "cost": "108.0100",
-   "threshold": 0.78,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "XRP",
-   "direction": "range",
-   "lower": 0.78,
-   "upper": 0.7999,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.037085"
-  },
-  "kalshi:KXXRPD-26DEC0917-T0.7799": {
-   "platform": "kalshi",
-   "market_id": "KXXRPD-26DEC0917-T0.7799",
-   "ticker": "KXXRPD-26DEC0917-T0.7799",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "2",
-   "cost": "1.5300",
-   "threshold": 0.7799,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "XRP",
-   "direction": "above",
-   "lower": 0.7799,
-   "upper": null,
-   "quality": "vorlauf",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.920000"
+   "mark": "0.440000"
   },
   "polymarket:7580478": {
    "platform": "polymarket",
@@ -863,86 +723,6 @@
    "hedge_cost": 0.0,
    "mark": "0.944380"
   },
-  "kalshi:KXSOLD-26DEC0917-T57.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-26DEC0917-T57.9999",
-   "ticker": "KXSOLD-26DEC0917-T57.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "10",
-   "cost": "8.9700",
-   "threshold": 57.9999,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 57.9999,
-   "upper": null,
-   "quality": "vorlauf",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
-  },
-  "kalshi:KXSOLE-26DEC0917-B60": {
-   "platform": "kalshi",
-   "market_id": "KXSOLE-26DEC0917-B60",
-   "ticker": "KXSOLE-26DEC0917-B60",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "310",
-   "cost": "62.3600",
-   "threshold": 60.0,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "SOL",
-   "direction": "range",
-   "lower": 60.0,
-   "upper": 60.9999,
-   "quality": "vorlauf",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.040032"
-  },
-  "kalshi:KXXRPD-26DEC0917-T0.8199": {
-   "platform": "kalshi",
-   "market_id": "KXXRPD-26DEC0917-T0.8199",
-   "ticker": "KXXRPD-26DEC0917-T0.8199",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "136",
-   "cost": "102.4800",
-   "threshold": 0.8199,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "XRP",
-   "direction": "above",
-   "lower": 0.8199,
-   "upper": null,
-   "quality": "vorlauf",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.847191"
-  },
-  "kalshi:KXSOLE-26DEC0917-B61": {
-   "platform": "kalshi",
-   "market_id": "KXSOLE-26DEC0917-B61",
-   "ticker": "KXSOLE-26DEC0917-B61",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "238",
-   "cost": "50.2700",
-   "threshold": 61.0,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "SOL",
-   "direction": "range",
-   "lower": 61.0,
-   "upper": 61.9999,
-   "quality": "vorlauf",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.092990"
-  },
   "polymarket:7611489": {
    "platform": "polymarket",
    "market_id": "7611489",
@@ -961,47 +741,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.570000"
-  },
-  "kalshi:KXSOLD-26DEC0917-T63.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-26DEC0917-T63.9999",
-   "ticker": "KXSOLD-26DEC0917-T63.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "2",
-   "cost": "1.9100",
-   "threshold": 63.9999,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 63.9999,
-   "upper": null,
-   "quality": "vorlauf",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
-  },
-  "kalshi:KXSOLD-26DEC0917-T59.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-26DEC0917-T59.9999",
-   "ticker": "KXSOLD-26DEC0917-T59.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "6",
-   "cost": "5.4400",
-   "threshold": 59.9999,
-   "settle_time": "2026-12-09T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 59.9999,
-   "upper": null,
-   "quality": "vorlauf",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
+   "mark": "0.599615"
   },
   "kalshi:KXXRPD-26DEC1017-T0.8799": {
    "platform": "kalshi",
@@ -1021,7 +761,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.880000"
+   "mark": "0.920000"
   }
  }
 }
