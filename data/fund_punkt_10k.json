@@ -1,7 +1,7 @@
 {
  "name": "punkt_10k",
  "start": "10000",
- "cash": "621.00414",
+ "cash": "339.09777",
  "positions": {
   "kalshi:KXBTCY-27JAN0100-B97500": {
    "platform": "kalshi",
@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.994831"
+   "mark": "0.991879"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -121,7 +121,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.012000"
+   "mark": "0.011000"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -141,7 +141,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.320000"
+   "mark": "0.323000"
   },
   "kalshi:KXBTCY-27JAN0100-B82500": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.085946"
+   "mark": "0.089563"
   },
   "kalshi:KXBTCY-27JAN0100-B92500": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.700000"
+   "mark": "0.734067"
   },
   "polymarket:7611471": {
    "platform": "polymarket",
@@ -261,7 +261,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.990841"
+   "mark": "0.991838"
   },
   "polymarket:7660161": {
    "platform": "polymarket",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.190000"
+   "mark": "0.198824"
   },
   "polymarket:7611489": {
    "platform": "polymarket",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.290000"
+   "mark": "0.300000"
   },
   "polymarket:7705722": {
    "platform": "polymarket",
@@ -421,6 +421,86 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0
+  },
+  "kalshi:KXXRPD-26DEC1217-T0.7399": {
+   "platform": "kalshi",
+   "market_id": "KXXRPD-26DEC1217-T0.7399",
+   "ticker": "KXXRPD-26DEC1217-T0.7399",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "1308",
+   "cost": "125.2200",
+   "threshold": 0.7399,
+   "settle_time": "2026-12-12T22:00:00Z",
+   "asset": "XRP",
+   "direction": "above",
+   "lower": 0.7399,
+   "upper": null,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.062959"
+  },
+  "kalshi:KXXRP-26DEC1217-B0.8099500": {
+   "platform": "kalshi",
+   "market_id": "KXXRP-26DEC1217-B0.8099500",
+   "ticker": "KXXRP-26DEC1217-B0.8099500",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "135",
+   "cost": "12.9300",
+   "threshold": 0.8,
+   "settle_time": "2026-12-12T22:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.8,
+   "upper": 0.8199,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.050000"
+  },
+  "kalshi:KXXRP-26DEC1217-B0.7699500": {
+   "platform": "kalshi",
+   "market_id": "KXXRP-26DEC1217-B0.7699500",
+   "ticker": "KXXRP-26DEC1217-B0.7699500",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "32",
+   "cost": "21.2300",
+   "threshold": 0.76,
+   "settle_time": "2026-12-12T22:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.76,
+   "upper": 0.7799,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.610000"
+  },
+  "polymarket:7638357": {
+   "platform": "polymarket",
+   "market_id": "7638357",
+   "ticker": null,
+   "yes_token": "813936624332271165418387893271711501437169284707390497334999365864210300928",
+   "no_token": "813936624332271165418387893271711501437169284707390497334999365864210300929",
+   "side": "yes",
+   "shares": "529",
+   "cost": "122.52637",
+   "threshold": 0.8,
+   "settle_time": "2026-12-13T17:00:00Z",
+   "asset": "XRP",
+   "direction": "above",
+   "lower": 0.8,
+   "upper": null,
+   "quality": "interpoliert",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.161112"
   }
  }
 }
