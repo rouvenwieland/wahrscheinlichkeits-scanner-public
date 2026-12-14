@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.996821"
+   "mark": "0.998000"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.001014"
+   "mark": "0.001000"
   },
   "kalshi:KXBTCY-27JAN0100-B72500": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.003666"
+   "mark": "0.002000"
   },
   "kalshi:KXETHY-27JAN0100-B3375": {
    "platform": "kalshi",
@@ -141,7 +141,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.339000"
+   "mark": "0.341000"
   },
   "kalshi:KXBTCY-27JAN0100-B82500": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.055000"
+   "mark": "0.054101"
   },
   "kalshi:KXBTCY-27JAN0100-B92500": {
    "platform": "kalshi",
@@ -241,27 +241,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.720000"
-  },
-  "polymarket:7660161": {
-   "platform": "polymarket",
-   "market_id": "7660161",
-   "ticker": null,
-   "yes_token": "1309830174886530089042442029807831731628079329674984133369850200248767481088",
-   "no_token": "1309830174886530089042442029807831731628079329674984133369850200248767481089",
-   "side": "no",
-   "shares": "136",
-   "cost": "83.88480",
-   "threshold": 50.0,
-   "settle_time": "2026-12-14T17:00:00Z",
-   "asset": "SOL",
-   "direction": "range",
-   "lower": 50.0,
-   "upper": 60.0,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.000110"
+   "mark": "0.728333"
   },
   "polymarket:7705720": {
    "platform": "polymarket",
@@ -301,7 +281,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.150000"
+   "mark": "0.140000"
   },
   "polymarket:7727083": {
    "platform": "polymarket",
@@ -321,27 +301,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.910000"
-  },
-  "polymarket:7660191": {
-   "platform": "polymarket",
-   "market_id": "7660191",
-   "ticker": null,
-   "yes_token": "863902266832786336156091892353937308642328993108974080275053210654497308672",
-   "no_token": "863902266832786336156091892353937308642328993108974080275053210654497308673",
-   "side": "no",
-   "shares": "1150",
-   "cost": "73.54020",
-   "threshold": 0.7,
-   "settle_time": "2026-12-14T17:00:00Z",
-   "asset": "XRP",
-   "direction": "above",
-   "lower": 0.7,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.000004"
+   "mark": "0.900000"
   }
  }
 }
