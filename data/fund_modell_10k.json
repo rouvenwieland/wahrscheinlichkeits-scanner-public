@@ -1,7 +1,7 @@
 {
  "name": "modell_10k",
  "start": "10000",
- "cash": "7683.10069",
+ "cash": "6344.96069",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B1875": {
    "platform": "kalshi",
@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.031679,
-   "mark": "0.036209"
+   "mark": "0.037196"
   },
   "kalshi:KXBTCY-27JAN0100-B72500": {
    "platform": "kalshi",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.053009,
-   "mark": "0.001000"
+   "mark": "0.001234"
   },
   "kalshi:KXBTCY-27JAN0100-B62500": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.065532,
-   "mark": "0.005747"
+   "mark": "0.006362"
   },
   "kalshi:KXETHY-27JAN0100-B1375": {
    "platform": "kalshi",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.028186,
-   "mark": "0.454231"
+   "mark": "0.450866"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -121,7 +121,67 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.026142,
-   "mark": "0.973384"
+   "mark": "0.970986"
+  },
+  "kalshi:KXBTCD-26DEC1817-T44499.99": {
+   "platform": "kalshi",
+   "market_id": "KXBTCD-26DEC1817-T44499.99",
+   "ticker": "KXBTCD-26DEC1817-T44499.99",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "939",
+   "cost": "448.2700",
+   "threshold": 44499.99,
+   "settle_time": "2026-12-18T22:00:00Z",
+   "asset": "BTC",
+   "direction": "above",
+   "lower": 44499.99,
+   "upper": null,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.028903,
+   "mark": "0.439489"
+  },
+  "kalshi:KXBTCD-26DEC1817-T43499.99": {
+   "platform": "kalshi",
+   "market_id": "KXBTCD-26DEC1817-T43499.99",
+   "ticker": "KXBTCD-26DEC1817-T43499.99",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "771",
+   "cost": "445.0600",
+   "threshold": 43499.99,
+   "settle_time": "2026-12-18T22:00:00Z",
+   "asset": "BTC",
+   "direction": "above",
+   "lower": 43499.99,
+   "upper": null,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.03247,
+   "mark": "0.530428"
+  },
+  "kalshi:KXBTCY-27JAN0100-B47500": {
+   "platform": "kalshi",
+   "market_id": "KXBTCY-27JAN0100-B47500",
+   "ticker": "KXBTCY-27JAN0100-B47500",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "1981",
+   "cost": "444.8100",
+   "threshold": 45000.0,
+   "settle_time": "2027-01-01T05:00:00Z",
+   "asset": "BTC",
+   "direction": "range",
+   "lower": 45000.0,
+   "upper": 49999.99,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.058362,
+   "mark": "0.184402"
   }
  }
 }
