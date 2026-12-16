@@ -623,3 +623,5 @@ time,kind,platform,market,side,shares,avg_price,fee,cash_flow,cash_after,note
 2026-12-16T17:47:27Z,SETTLE,polymarket,7705653,yes,5,0,0,0,590.55026,ergebnis=no
 2026-12-16T18:47:27Z,BUY,polymarket,7727042,yes,33,0.63,0.53846,-21.32846,569.22180,
 2026-12-16T21:47:16Z,BUY,kalshi,KXSOLD-26DEC1717-T52.9999,yes,71,0.6500,1.14,-47.2900,521.93180,
+2026-12-16T22:47:04Z,SETTLE,kalshi,KXETH-26DEC1617-B1410,yes,30,0,0,0,521.93180,ergebnis=no
+2026-12-16T22:47:04Z,SETTLE,kalshi,KXETH-26DEC1617-B1370,yes,30,0,0,0,521.93180,ergebnis=no
