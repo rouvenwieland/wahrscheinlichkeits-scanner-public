@@ -1,7 +1,7 @@
 {
  "name": "modell_10k",
  "start": "10000",
- "cash": "6824.96069",
+ "cash": "8534.96069",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B1875": {
    "platform": "kalshi",
@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.031679,
-   "mark": "0.065117"
+   "mark": "0.070222"
   },
   "kalshi:KXBTCY-27JAN0100-B72500": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.065532,
-   "mark": "0.009000"
+   "mark": "0.005905"
   },
   "kalshi:KXETHY-27JAN0100-B1375": {
    "platform": "kalshi",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.028186,
-   "mark": "0.362971"
+   "mark": "0.256043"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -101,47 +101,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.016494,
-   "mark": "0.950165"
-  },
-  "kalshi:KXBTCD-26DEC1817-T44499.99": {
-   "platform": "kalshi",
-   "market_id": "KXBTCD-26DEC1817-T44499.99",
-   "ticker": "KXBTCD-26DEC1817-T44499.99",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "939",
-   "cost": "448.2700",
-   "threshold": 44499.99,
-   "settle_time": "2026-12-18T22:00:00Z",
-   "asset": "BTC",
-   "direction": "above",
-   "lower": 44499.99,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.028903,
-   "mark": "0.990000"
-  },
-  "kalshi:KXBTCD-26DEC1817-T43499.99": {
-   "platform": "kalshi",
-   "market_id": "KXBTCD-26DEC1817-T43499.99",
-   "ticker": "KXBTCD-26DEC1817-T43499.99",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "771",
-   "cost": "445.0600",
-   "threshold": 43499.99,
-   "settle_time": "2026-12-18T22:00:00Z",
-   "asset": "BTC",
-   "direction": "above",
-   "lower": 43499.99,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.03247,
-   "mark": "0.990000"
+   "mark": "0.950215"
   },
   "kalshi:KXBTCY-27JAN0100-B47500": {
    "platform": "kalshi",
@@ -161,7 +121,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.058362,
-   "mark": "0.360848"
+   "mark": "0.353583"
   }
  }
 }
