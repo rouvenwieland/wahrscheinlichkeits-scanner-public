@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_10k",
  "start": "10000",
- "cash": "4803.67172",
+ "cash": "5727.67172",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.066411"
+   "mark": "0.064763"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.404304"
+   "mark": "0.403985"
   },
   "kalshi:KXBTCY-27JAN0100-B67500": {
    "platform": "kalshi",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.003000"
+   "mark": "0.002000"
   },
   "kalshi:KXBTCY-27JAN0100-B92500": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.008000"
+   "mark": "0.007000"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.384391"
+   "mark": "0.393406"
   },
   "kalshi:KXETHY-27JAN0100-B2125": {
    "platform": "kalshi",
@@ -301,7 +301,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.011000"
+   "mark": "0.010000"
   },
   "kalshi:KXETHY-27JAN0100-B1125": {
    "platform": "kalshi",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.076163"
+   "mark": "0.075184"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -342,26 +342,6 @@
    "band": "modell",
    "hedge_cost": 0.0,
    "mark": "0.950000"
-  },
-  "polymarket:7747378": {
-   "platform": "polymarket",
-   "market_id": "7747378",
-   "ticker": null,
-   "yes_token": "834888167839397207507887474172939269548664715269188018332688429134502690816",
-   "no_token": "834888167839397207507887474172939269548664715269188018332688429134502690817",
-   "side": "yes",
-   "shares": "5",
-   "cost": "2.93579",
-   "threshold": 46000.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "BTC",
-   "direction": "above",
-   "lower": 46000.0,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.092000"
   },
   "kalshi:KXETHD-26DEC1817-T1449.99": {
    "platform": "kalshi",
@@ -421,7 +401,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.940000"
+   "mark": "0.980000"
   },
   "kalshi:KXXRPD-26DEC1817-T0.8999": {
    "platform": "kalshi",
@@ -441,27 +421,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.940000"
-  },
-  "polymarket:7747386": {
-   "platform": "polymarket",
-   "market_id": "7747386",
-   "ticker": null,
-   "yes_token": "673676251164649364563384916450897148976836336776015619664930295606486761472",
-   "no_token": "673676251164649364563384916450897148976836336776015619664930295606486761473",
-   "side": "no",
-   "shares": "26",
-   "cost": "24.68897",
-   "threshold": 54000.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "BTC",
-   "direction": "above",
-   "lower": 54000.0,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.999000"
+   "mark": "0.980000"
   },
   "polymarket:7799451": {
    "platform": "polymarket",
@@ -481,27 +441,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.993000"
-  },
-  "polymarket:7747375": {
-   "platform": "polymarket",
-   "market_id": "7747375",
-   "ticker": null,
-   "yes_token": "1029931897764712187243212082743552192582685865243666114516643033003713364992",
-   "no_token": "1029931897764712187243212082743552192582685865243666114516643033003713364993",
-   "side": "no",
-   "shares": "9",
-   "cost": "7.12811",
-   "threshold": 1300.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "ETH",
-   "direction": "range",
-   "lower": 1300.0,
-   "upper": 1400.0,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.993000"
+   "mark": "0.996000"
   },
   "polymarket:7775467": {
    "platform": "polymarket",
@@ -541,67 +481,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.890000"
-  },
-  "polymarket:7747355": {
-   "platform": "polymarket",
-   "market_id": "7747355",
-   "ticker": null,
-   "yes_token": "957416516533834876769232258553855419952508071420629542092024681740590122240",
-   "no_token": "957416516533834876769232258553855419952508071420629542092024681740590122241",
-   "side": "yes",
-   "shares": "667",
-   "cost": "189.29260",
-   "threshold": 46000.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "BTC",
-   "direction": "range",
-   "lower": 46000.0,
-   "upper": 48000.0,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.072867"
-  },
-  "polymarket:7747403": {
-   "platform": "polymarket",
-   "market_id": "7747403",
-   "ticker": null,
-   "yes_token": "561866981381521634193395758079749934488475004756406286177308480395720785920",
-   "no_token": "561866981381521634193395758079749934488475004756406286177308480395720785921",
-   "side": "no",
-   "shares": "10",
-   "cost": "9.15733",
-   "threshold": 60.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 60.0,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.981000"
-  },
-  "polymarket:7747358": {
-   "platform": "polymarket",
-   "market_id": "7747358",
-   "ticker": null,
-   "yes_token": "779049589676942442182136807308768387737939513529167542786496686729981853696",
-   "no_token": "779049589676942442182136807308768387737939513529167542786496686729981853697",
-   "side": "no",
-   "shares": "380",
-   "cost": "359.76978",
-   "threshold": 1500.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "ETH",
-   "direction": "above",
-   "lower": 1500.0,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.236605"
+   "mark": "0.900000"
   },
   "kalshi:KXSOLD-26DEC1817-T55.9999": {
    "platform": "kalshi",
@@ -621,7 +501,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.850333"
+   "mark": "0.930000"
   },
   "kalshi:KXSOLD-26DEC1817-T56.9999": {
    "platform": "kalshi",
@@ -641,47 +521,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.520000"
-  },
-  "polymarket:7747377": {
-   "platform": "polymarket",
-   "market_id": "7747377",
-   "ticker": null,
-   "yes_token": "1029931897764712187243212082743552192582685865243666114516643033003713365248",
-   "no_token": "1029931897764712187243212082743552192582685865243666114516643033003713365249",
-   "side": "yes",
-   "shares": "465",
-   "cost": "390.54281",
-   "threshold": 1400.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "ETH",
-   "direction": "range",
-   "lower": 1400.0,
-   "upper": 1500.0,
-   "quality": "vorlauf",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.236731"
-  },
-  "polymarket:7747380": {
-   "platform": "polymarket",
-   "market_id": "7747380",
-   "ticker": null,
-   "yes_token": "1029931897764712187243212082743552192582685865243666114516643033003713365504",
-   "no_token": "1029931897764712187243212082743552192582685865243666114516643033003713365505",
-   "side": "no",
-   "shares": "21",
-   "cost": "20.13783",
-   "threshold": 1500.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "ETH",
-   "direction": "range",
-   "lower": 1500.0,
-   "upper": 1600.0,
-   "quality": "vorlauf",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.142000"
+   "mark": "0.690000"
   },
   "kalshi:KXBTCD-26DEC1817-T45999.99": {
    "platform": "kalshi",
@@ -701,7 +541,7 @@
    "quality": "vorlauf",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.690000"
+   "mark": "0.720000"
   },
   "kalshi:KXBTCD-26DEC1817-T46499.99": {
    "platform": "kalshi",
@@ -721,27 +561,7 @@
    "quality": "vorlauf",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.880000"
-  },
-  "polymarket:7747351": {
-   "platform": "polymarket",
-   "market_id": "7747351",
-   "ticker": null,
-   "yes_token": "957416516533834876769232258553855419952508071420629542092024681740590121984",
-   "no_token": "957416516533834876769232258553855419952508071420629542092024681740590121985",
-   "side": "yes",
-   "shares": "13",
-   "cost": "12.14924",
-   "threshold": 44000.0,
-   "settle_time": "2026-12-18T17:00:00Z",
-   "asset": "BTC",
-   "direction": "range",
-   "lower": 44000.0,
-   "upper": 46000.0,
-   "quality": "vorlauf",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.881000"
+   "mark": "0.920000"
   }
  }
 }
