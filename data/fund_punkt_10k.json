@@ -1,7 +1,7 @@
 {
  "name": "punkt_10k",
  "start": "10000",
- "cash": "0.01539",
+ "cash": "233.01539",
  "positions": {
   "kalshi:KXBTCY-27JAN0100-B97500": {
    "platform": "kalshi",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.998045"
+   "mark": "0.998171"
   },
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -141,7 +141,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.485000"
+   "mark": "0.494000"
   },
   "kalshi:KXBTCY-27JAN0100-B82500": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.104000"
+   "mark": "0.117138"
   },
   "kalshi:KXBTCY-27JAN0100-B92500": {
    "platform": "kalshi",
@@ -261,67 +261,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.140731"
-  },
-  "kalshi:KXSOLD-26DEC1917-T56.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-26DEC1917-T56.9999",
-   "ticker": "KXSOLD-26DEC1917-T56.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "128",
-   "cost": "90.2400",
-   "threshold": 56.9999,
-   "settle_time": "2026-12-19T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 56.9999,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
-  },
-  "kalshi:KXSOLD-26DEC1917-T55.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-26DEC1917-T55.9999",
-   "ticker": "KXSOLD-26DEC1917-T55.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "102",
-   "cost": "88.5800",
-   "threshold": 55.9999,
-   "settle_time": "2026-12-19T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 55.9999,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
-  },
-  "kalshi:KXXRP-26DEC1917-B0.7899500": {
-   "platform": "kalshi",
-   "market_id": "KXXRP-26DEC1917-B0.7899500",
-   "ticker": "KXXRP-26DEC1917-B0.7899500",
-   "yes_token": null,
-   "no_token": null,
-   "side": "yes",
-   "shares": "3",
-   "cost": "0.7300",
-   "threshold": 0.78,
-   "settle_time": "2026-12-19T22:00:00Z",
-   "asset": "XRP",
-   "direction": "range",
-   "lower": 0.78,
-   "upper": 0.7999,
-   "quality": "interpoliert",
-   "band": "punkt",
-   "hedge_cost": 0.0,
-   "mark": "0.980000"
+   "mark": "0.130000"
   }
  }
 }

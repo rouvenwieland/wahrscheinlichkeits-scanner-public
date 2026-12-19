@@ -453,3 +453,5 @@ time,kind,platform,market,side,shares,avg_price,fee,cash_flow,cash_after,note
 2026-12-19T01:47:28Z,BUY,kalshi,KXSOLE-26DEC1917-B59,yes,15,0.2200,0.19,-3.4900,36.06701,
 2026-12-19T17:47:30Z,SETTLE,polymarket,7775467,yes,9,1,0,9,45.06701,ergebnis=yes
 2026-12-19T18:47:28Z,BUY,kalshi,KXSOLD-26DEC2517-T53.9999,no,39,0.1000,0.25,-4.1500,40.91701,
+2026-12-19T22:47:46Z,SETTLE,kalshi,KXETH-26DEC1917-B1500,yes,4,0,0,0,40.91701,ergebnis=no
+2026-12-19T22:47:46Z,SETTLE,kalshi,KXSOLE-26DEC1917-B59,yes,15,0,0,0,40.91701,ergebnis=no
