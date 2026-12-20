@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_10k",
  "start": "10000",
- "cash": "5183.75025",
+ "cash": "4766.04025",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.090926"
+   "mark": "0.090131"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.464161"
+   "mark": "0.467040"
   },
   "kalshi:KXBTCY-27JAN0100-B67500": {
    "platform": "kalshi",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.002000"
+   "mark": "0.003000"
   },
   "kalshi:KXBTCY-27JAN0100-B92500": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.001000"
+   "mark": "0.001028"
   },
   "kalshi:KXBTCY-27JAN0100-B82500": {
    "platform": "kalshi",
@@ -201,7 +201,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.000886"
+   "mark": "0.001000"
   },
   "kalshi:KXBTCY-27JAN0100-B102500": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.010470"
+   "mark": "0.011174"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -261,7 +261,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.001000"
+   "mark": "0.002668"
   },
   "kalshi:KXETHY-27JAN0100-B1375": {
    "platform": "kalshi",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.315203"
+   "mark": "0.315201"
   },
   "kalshi:KXETHY-27JAN0100-B2125": {
    "platform": "kalshi",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.056294"
+   "mark": "0.056322"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -341,7 +341,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.956032"
+   "mark": "0.960000"
   },
   "polymarket:7799451": {
    "platform": "polymarket",
@@ -381,7 +381,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.987664"
+   "mark": "0.989720"
   },
   "polymarket:7799392": {
    "platform": "polymarket",
@@ -401,7 +401,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.804110"
+   "mark": "0.760000"
   },
   "kalshi:KXSOLD-26DEC2517-T53.9999": {
    "platform": "kalshi",
@@ -421,7 +421,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.083186"
+   "mark": "0.090000"
   },
   "kalshi:KXSOLE-26DEC2017-B58": {
    "platform": "kalshi",
@@ -441,7 +441,47 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.160000"
+   "mark": "0.130000"
+  },
+  "kalshi:KXSOLE-26DEC2017-B61": {
+   "platform": "kalshi",
+   "market_id": "KXSOLE-26DEC2017-B61",
+   "ticker": "KXSOLE-26DEC2017-B61",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "226",
+   "cost": "24.0300",
+   "threshold": 61.0,
+   "settle_time": "2026-12-20T22:00:00Z",
+   "asset": "SOL",
+   "direction": "range",
+   "lower": 61.0,
+   "upper": 61.9999,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.070000"
+  },
+  "kalshi:KXSOLE-26DEC2017-B59": {
+   "platform": "kalshi",
+   "market_id": "KXSOLE-26DEC2017-B59",
+   "ticker": "KXSOLE-26DEC2017-B59",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "575",
+   "cost": "393.6800",
+   "threshold": 59.0,
+   "settle_time": "2026-12-20T22:00:00Z",
+   "asset": "SOL",
+   "direction": "range",
+   "lower": 59.0,
+   "upper": 59.9999,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.605443"
   }
  }
 }
