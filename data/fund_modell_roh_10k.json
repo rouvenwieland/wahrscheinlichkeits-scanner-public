@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_10k",
  "start": "10000",
- "cash": "5491.89474",
+ "cash": "5196.36474",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -401,7 +401,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.414283"
+   "mark": "0.370000"
   },
   "kalshi:KXBTCD-26DEC2517-T37999.99": {
    "platform": "kalshi",
@@ -441,7 +441,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.430000"
+   "mark": "0.270000"
   },
   "kalshi:KXETH-26DEC2417-B1520": {
    "platform": "kalshi",
@@ -482,6 +482,66 @@
    "band": "modell",
    "hedge_cost": 0.0,
    "mark": "0.260000"
+  },
+  "kalshi:KXBTCD-26DEC2417-T47999.99": {
+   "platform": "kalshi",
+   "market_id": "KXBTCD-26DEC2417-T47999.99",
+   "ticker": "KXBTCD-26DEC2417-T47999.99",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "125",
+   "cost": "60.4400",
+   "threshold": 47999.99,
+   "settle_time": "2026-12-24T22:00:00Z",
+   "asset": "BTC",
+   "direction": "above",
+   "lower": 47999.99,
+   "upper": null,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.014468"
+  },
+  "kalshi:KXBTCD-26DEC2417-T47749.99": {
+   "platform": "kalshi",
+   "market_id": "KXBTCD-26DEC2417-T47749.99",
+   "ticker": "KXBTCD-26DEC2417-T47749.99",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "364",
+   "cost": "222.2000",
+   "threshold": 47749.99,
+   "settle_time": "2026-12-24T22:00:00Z",
+   "asset": "BTC",
+   "direction": "above",
+   "lower": 47749.99,
+   "upper": null,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.137920"
+  },
+  "kalshi:KXSOLD-26DEC2417-T57.9999": {
+   "platform": "kalshi",
+   "market_id": "KXSOLD-26DEC2417-T57.9999",
+   "ticker": "KXSOLD-26DEC2417-T57.9999",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "15",
+   "cost": "12.8900",
+   "threshold": 57.9999,
+   "settle_time": "2026-12-24T22:00:00Z",
+   "asset": "SOL",
+   "direction": "above",
+   "lower": 57.9999,
+   "upper": null,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.351333"
   }
  }
 }
