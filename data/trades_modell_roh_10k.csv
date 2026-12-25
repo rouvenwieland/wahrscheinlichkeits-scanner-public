@@ -821,3 +821,6 @@ time,kind,platform,market,side,shares,avg_price,fee,cash_flow,cash_after,note
 2026-12-25T08:47:11Z,BUY,polymarket,7905914,no,11,0.95,0.03658,-10.48658,5406.27284,
 2026-12-25T10:47:17Z,BUY,polymarket,7905936,no,118,0.962,0.30195,-113.81795,5292.45489,
 2026-12-25T13:47:27Z,BUY,polymarket,7905910,yes,5,0.952,0.01599,-4.77599,5287.67890,
+2026-12-25T17:47:33Z,SETTLE,polymarket,7905914,no,11,1,0,11,5298.67890,ergebnis=no
+2026-12-25T17:47:33Z,SETTLE,polymarket,7905936,no,118,1,0,118,5416.67890,ergebnis=no
+2026-12-25T17:47:33Z,SETTLE,polymarket,7905910,yes,5,1,0,5,5421.67890,ergebnis=yes
