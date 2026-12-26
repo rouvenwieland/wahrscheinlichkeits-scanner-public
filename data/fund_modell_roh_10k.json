@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_10k",
  "start": "10000",
- "cash": "6798.57890",
+ "cash": "6766.36890",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.047765"
+   "mark": "0.051057"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.707000"
+   "mark": "0.716000"
   },
   "kalshi:KXBTCY-27JAN0100-B67500": {
    "platform": "kalshi",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.003000"
+   "mark": "0.002000"
   },
   "kalshi:KXBTCY-27JAN0100-B92500": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.036291"
+   "mark": "0.033461"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.209000"
+   "mark": "0.205371"
   },
   "kalshi:KXETHY-27JAN0100-B2125": {
    "platform": "kalshi",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.009218"
+   "mark": "0.002922"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -362,6 +362,26 @@
    "band": "modell",
    "hedge_cost": 0.0,
    "mark": "0.020000"
+  },
+  "kalshi:KXXRP-26DEC2617-B0.8299500": {
+   "platform": "kalshi",
+   "market_id": "KXXRP-26DEC2617-B0.8299500",
+   "ticker": "KXXRP-26DEC2617-B0.8299500",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "432",
+   "cost": "32.2100",
+   "threshold": 0.82,
+   "settle_time": "2026-12-26T22:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.82,
+   "upper": 0.8399,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.040000"
   }
  }
 }
