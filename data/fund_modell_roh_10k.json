@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_10k",
  "start": "10000",
- "cash": "6145.91751",
+ "cash": "6133.18751",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.745371"
+   "mark": "0.740960"
   },
   "kalshi:KXBTCY-27JAN0100-B67500": {
    "platform": "kalshi",
@@ -101,7 +101,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.996231"
+   "mark": "0.997112"
   },
   "kalshi:KXBTCY-27JAN0100-B87500": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.016236"
+   "mark": "0.016560"
   },
   "kalshi:KXBTCY-27JAN0100-B77500": {
    "platform": "kalshi",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.156689"
+   "mark": "0.160286"
   },
   "kalshi:KXETHY-27JAN0100-B2125": {
    "platform": "kalshi",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.006666"
+   "mark": "0.006731"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -361,7 +361,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.337249"
+   "mark": "0.263914"
   },
   "kalshi:KXXRP-26DEC2717-B0.7699500": {
    "platform": "kalshi",
@@ -401,7 +401,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.242531"
+   "mark": "0.200000"
   },
   "polymarket:7947615": {
    "platform": "polymarket",
@@ -421,7 +421,7 @@
    "quality": "vorlauf",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.190643"
+   "mark": "0.240621"
   },
   "polymarket:7947647": {
    "platform": "polymarket",
@@ -441,7 +441,27 @@
    "quality": "vorlauf",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.164174"
+   "mark": "0.192076"
+  },
+  "kalshi:KXSOLE-26DEC2717-B60": {
+   "platform": "kalshi",
+   "market_id": "KXSOLE-26DEC2717-B60",
+   "ticker": "KXSOLE-26DEC2717-B60",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "20",
+   "cost": "12.7300",
+   "threshold": 60.0,
+   "settle_time": "2026-12-27T22:00:00Z",
+   "asset": "SOL",
+   "direction": "range",
+   "lower": 60.0,
+   "upper": 60.9999,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.580000"
   }
  }
 }
