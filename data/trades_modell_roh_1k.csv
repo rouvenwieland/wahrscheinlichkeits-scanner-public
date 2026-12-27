@@ -724,3 +724,6 @@ time,kind,platform,market,side,shares,avg_price,fee,cash_flow,cash_after,note
 2026-12-27T09:47:26Z,BUY,polymarket,7947615,yes,237,0.25,3.11063,-62.36063,731.49540,
 2026-12-27T09:47:26Z,BUY,polymarket,7947647,yes,277,0.21,3.21680,-61.38680,670.10860,
 2026-12-27T10:47:22Z,BUY,kalshi,KXSOLE-26DEC2717-B60,no,20,0.6200,0.33,-12.7300,657.37860,
+2026-12-27T17:47:18Z,SETTLE,polymarket,7947578,no,260,0,0,0,657.37860,ergebnis=yes
+2026-12-27T17:47:18Z,SETTLE,polymarket,7947615,yes,237,0,0,0,657.37860,ergebnis=no
+2026-12-27T17:47:18Z,SETTLE,polymarket,7947647,yes,277,0,0,0,657.37860,ergebnis=no

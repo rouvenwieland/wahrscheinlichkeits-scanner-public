@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.070107"
+   "mark": "0.071000"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.748000"
+   "mark": "0.754000"
   },
   "kalshi:KXBTCY-27JAN0100-B67500": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.157018"
+   "mark": "0.152902"
   },
   "kalshi:KXBTCY-27JAN0100-B57500": {
    "platform": "kalshi",
@@ -201,7 +201,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.064000"
+   "mark": "0.068000"
   },
   "kalshi:KXETHY-27JAN0100-B2125": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.398000"
+   "mark": "0.386000"
   },
   "kalshi:KXBTCY-27JAN0100-B72500": {
    "platform": "kalshi",
@@ -281,7 +281,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.935364"
+   "mark": "0.939000"
   },
   "kalshi:KXBTCY-27JAN0100-B62500": {
    "platform": "kalshi",
@@ -321,7 +321,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.008000"
+   "mark": "0.006000"
   },
   "kalshi:KXSOLD26-27JAN0100-T99.99": {
    "platform": "kalshi",
@@ -361,7 +361,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.024000"
+   "mark": "0.010059"
   },
   "kalshi:KXBTCY-27JAN0100-B47500": {
    "platform": "kalshi",
@@ -381,27 +381,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.581000"
-  },
-  "polymarket:7947578": {
-   "platform": "polymarket",
-   "market_id": "7947578",
-   "ticker": null,
-   "yes_token": "1215697436848544073186290001379621909271432676010048613696641028415469651456",
-   "no_token": "1215697436848544073186290001379621909271432676010048613696641028415469651457",
-   "side": "no",
-   "shares": "260",
-   "cost": "57.61938",
-   "threshold": 48000.0,
-   "settle_time": "2026-12-27T17:00:00Z",
-   "asset": "BTC",
-   "direction": "range",
-   "lower": 48000.0,
-   "upper": 50000.0,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.060962"
+   "mark": "0.579959"
   },
   "kalshi:KXXRP-26DEC2717-B0.7699500": {
    "platform": "kalshi",
@@ -441,47 +421,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.190000"
-  },
-  "polymarket:7947615": {
-   "platform": "polymarket",
-   "market_id": "7947615",
-   "ticker": null,
-   "yes_token": "1022622775302971328817438440882667495265262075348665208227214221073130193920",
-   "no_token": "1022622775302971328817438440882667495265262075348665208227214221073130193921",
-   "side": "yes",
-   "shares": "237",
-   "cost": "62.36063",
-   "threshold": 50.0,
-   "settle_time": "2026-12-27T17:00:00Z",
-   "asset": "SOL",
-   "direction": "range",
-   "lower": 50.0,
-   "upper": 60.0,
-   "quality": "vorlauf",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.020000"
-  },
-  "polymarket:7947647": {
-   "platform": "polymarket",
-   "market_id": "7947647",
-   "ticker": null,
-   "yes_token": "1024891711899891936531659580262665670996265380791464278294794647394542683392",
-   "no_token": "1024891711899891936531659580262665670996265380791464278294794647394542683393",
-   "side": "yes",
-   "shares": "277",
-   "cost": "61.38680",
-   "threshold": 0.7,
-   "settle_time": "2026-12-27T17:00:00Z",
-   "asset": "XRP",
-   "direction": "range",
-   "lower": 0.7,
-   "upper": 0.8,
-   "quality": "vorlauf",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.005181"
+   "mark": "0.200000"
   },
   "kalshi:KXSOLE-26DEC2717-B60": {
    "platform": "kalshi",
@@ -501,7 +441,7 @@
    "quality": "vorlauf",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.440000"
+   "mark": "0.380000"
   }
  }
 }
