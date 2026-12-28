@@ -1,7 +1,7 @@
 {
  "name": "modell_roh",
  "start": "100",
- "cash": "81.88945",
+ "cash": "76.54757",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.012000"
+   "mark": "0.016128"
   },
   "kalshi:KXETHY-27JAN0100-B1625": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.653000"
+   "mark": "0.696000"
   },
   "kalshi:KXBTCY-27JAN0100-B67500": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.315000"
+   "mark": "0.268000"
   },
   "kalshi:KXBTCY-27JAN0100-B57500": {
    "platform": "kalshi",
@@ -201,7 +201,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.025000"
+   "mark": "0.026000"
   },
   "kalshi:KXBTCY-27JAN0100-B52500": {
    "platform": "kalshi",
@@ -221,7 +221,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.227000"
+   "mark": "0.279832"
   },
   "kalshi:KXBTCY-27JAN0100-B62500": {
    "platform": "kalshi",
@@ -301,7 +301,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.790000"
+   "mark": "0.740000"
   },
   "polymarket:7966370": {
    "platform": "polymarket",
@@ -321,7 +321,27 @@
    "quality": "vorlauf",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.964000"
+   "mark": "0.923000"
+  },
+  "polymarket:7966347": {
+   "platform": "polymarket",
+   "market_id": "7966347",
+   "ticker": null,
+   "yes_token": "1028190741224160672357443111725137170514757420859293588389411492418098824960",
+   "no_token": "1028190741224160672357443111725137170514757420859293588389411492418098824961",
+   "side": "yes",
+   "shares": "7",
+   "cost": "5.34188",
+   "threshold": 48000.0,
+   "settle_time": "2026-12-28T17:00:00Z",
+   "asset": "BTC",
+   "direction": "range",
+   "lower": 48000.0,
+   "upper": 50000.0,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.740000"
   }
  }
 }
