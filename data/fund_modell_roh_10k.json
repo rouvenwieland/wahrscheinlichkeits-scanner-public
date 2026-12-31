@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_10k",
  "start": "10000",
- "cash": "6868.49727",
+ "cash": "6224.49239",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -401,7 +401,67 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.105089"
+   "mark": "0.026665"
+  },
+  "kalshi:KXBTCD-26DEC3117-T50999.99": {
+   "platform": "kalshi",
+   "market_id": "KXBTCD-26DEC3117-T50999.99",
+   "ticker": "KXBTCD-26DEC3117-T50999.99",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "782",
+   "cost": "420.3100",
+   "threshold": 50999.99,
+   "settle_time": "2026-12-31T22:00:00Z",
+   "asset": "BTC",
+   "direction": "above",
+   "lower": 50999.99,
+   "upper": null,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.185254"
+  },
+  "polymarket:8057263": {
+   "platform": "polymarket",
+   "market_id": "8057263",
+   "ticker": null,
+   "yes_token": "1211416526194862863962150776761269384550566718851266578926977088205801653248",
+   "no_token": "1211416526194862863962150776761269384550566718851266578926977088205801653249",
+   "side": "no",
+   "shares": "769",
+   "cost": "89.85996",
+   "threshold": 0.7,
+   "settle_time": "2027-01-02T17:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.7,
+   "upper": 0.8,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.064848"
+  },
+  "polymarket:8077006": {
+   "platform": "polymarket",
+   "market_id": "8077006",
+   "ticker": null,
+   "yes_token": "1225783788653531730989389009573052576899466497416367046437613466981647778816",
+   "no_token": "1225783788653531730989389009573052576899466497416367046437613466981647778817",
+   "side": "no",
+   "shares": "836",
+   "cost": "133.83492",
+   "threshold": 0.7,
+   "settle_time": "2027-01-03T17:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.7,
+   "upper": 0.8,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.105448"
   }
  }
 }

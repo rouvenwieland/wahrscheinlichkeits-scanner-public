@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_1k",
  "start": "1000",
- "cash": "1290.60181",
+ "cash": "1065.57461",
  "positions": {
   "kalshi:KXETHY-27JAN0100-B3125": {
    "platform": "kalshi",
@@ -441,7 +441,67 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.364271"
+   "mark": "0.083779"
+  },
+  "kalshi:KXBTCD-26DEC3117-T50999.99": {
+   "platform": "kalshi",
+   "market_id": "KXBTCD-26DEC3117-T50999.99",
+   "ticker": "KXBTCD-26DEC3117-T50999.99",
+   "yes_token": null,
+   "no_token": null,
+   "side": "no",
+   "shares": "143",
+   "cost": "76.8600",
+   "threshold": 50999.99,
+   "settle_time": "2026-12-31T22:00:00Z",
+   "asset": "BTC",
+   "direction": "above",
+   "lower": 50999.99,
+   "upper": null,
+   "quality": "vorlauf",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.267224"
+  },
+  "polymarket:8057263": {
+   "platform": "polymarket",
+   "market_id": "8057263",
+   "ticker": null,
+   "yes_token": "1211416526194862863962150776761269384550566718851266578926977088205801653248",
+   "no_token": "1211416526194862863962150776761269384550566718851266578926977088205801653249",
+   "side": "no",
+   "shares": "641",
+   "cost": "74.90277",
+   "threshold": 0.7,
+   "settle_time": "2027-01-02T17:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.7,
+   "upper": 0.8,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.065816"
+  },
+  "polymarket:8077006": {
+   "platform": "polymarket",
+   "market_id": "8077006",
+   "ticker": null,
+   "yes_token": "1225783788653531730989389009573052576899466497416367046437613466981647778816",
+   "no_token": "1225783788653531730989389009573052576899466497416367046437613466981647778817",
+   "side": "no",
+   "shares": "461",
+   "cost": "73.26443",
+   "threshold": 0.7,
+   "settle_time": "2027-01-03T17:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.7,
+   "upper": 0.8,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.109880"
   }
  }
 }
