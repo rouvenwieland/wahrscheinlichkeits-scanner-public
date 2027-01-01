@@ -1,7 +1,7 @@
 {
  "name": "punkt",
  "start": "100",
- "cash": "14.02076",
+ "cash": "13.23076",
  "positions": {
   "kalshi:KXBTCD-27JAN0117-T50499.99": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.026000"
+   "mark": "0.015000"
   },
   "kalshi:KXXRPD-27JAN0117-T0.7199": {
    "platform": "kalshi",
@@ -101,7 +101,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.001000"
+   "mark": "0.002000"
   },
   "polymarket:8057263": {
    "platform": "polymarket",
@@ -121,7 +121,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.008000"
+   "mark": "0.007000"
   },
   "polymarket:8077006": {
    "platform": "polymarket",
@@ -161,7 +161,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.005000"
+   "mark": "0.007000"
   },
   "kalshi:KXBTCD-27JAN0117-T48999.99": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.720000"
+   "mark": "0.530000"
   },
   "kalshi:KXBTC-27JAN0117-B49750": {
    "platform": "kalshi",
@@ -201,7 +201,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.180000"
+   "mark": "0.070000"
   },
   "kalshi:KXSOLE-27JAN0117-B60": {
    "platform": "kalshi",
@@ -221,7 +221,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.595000"
+   "mark": "0.330000"
   },
   "kalshi:KXXRPD-27JAN0117-T0.7599": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.221133"
+   "mark": "0.073333"
   },
   "kalshi:KXSOLD-27JAN0117-T58.9999": {
    "platform": "kalshi",
@@ -262,6 +262,26 @@
    "band": "punkt",
    "hedge_cost": 0.0,
    "mark": "0.020000"
+  },
+  "kalshi:KXETH-27JAN0117-B1610": {
+   "platform": "kalshi",
+   "market_id": "KXETH-27JAN0117-B1610",
+   "ticker": "KXETH-27JAN0117-B1610",
+   "yes_token": null,
+   "no_token": null,
+   "side": "yes",
+   "shares": "1",
+   "cost": "0.7900",
+   "threshold": 1590.0,
+   "settle_time": "2027-01-01T22:00:00Z",
+   "asset": "ETH",
+   "direction": "range",
+   "lower": 1590.0,
+   "upper": 1629.99,
+   "quality": "vorlauf",
+   "band": "punkt",
+   "hedge_cost": 0.0,
+   "mark": "0.760000"
   }
  }
 }
