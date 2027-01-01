@@ -1590,3 +1590,6 @@ time,kind,platform,market,side,shares,avg_price,fee,cash_flow,cash_after,note
 2027-01-01T10:47:24Z,BUY,polymarket,8057163,no,9,0.7,0.13230,-6.43230,419.73449,
 2027-01-01T10:47:24Z,BUY,polymarket,8057184,no,55,0.67,0.85124,-37.70124,382.03325,
 2027-01-01T14:47:24Z,BUY,polymarket,8057239,yes,40,0.972,0.07620,-38.95620,343.07705,
+2027-01-01T17:47:18Z,SETTLE,polymarket,8039257,no,90,1,0,90,433.07705,ergebnis=no
+2027-01-01T17:47:18Z,SETTLE,polymarket,8039254,no,171,0,0,0,433.07705,ergebnis=yes
+2027-01-01T17:47:18Z,SETTLE,polymarket,8039306,yes,168,0,0,0,433.07705,ergebnis=no
