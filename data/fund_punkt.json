@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.940000"
+   "mark": "0.910000"
   },
   "polymarket:8076990": {
    "platform": "polymarket",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.006000"
+   "mark": "0.005000"
   },
   "polymarket:8076994": {
    "platform": "polymarket",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.026000"
+   "mark": "0.029000"
   },
   "kalshi:KXXRPD-27JAN0117-T0.7199": {
    "platform": "kalshi",
@@ -101,7 +101,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.005000"
+   "mark": "0.004000"
   },
   "polymarket:8057263": {
    "platform": "polymarket",
@@ -121,7 +121,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.006381"
+   "mark": "0.007476"
   },
   "polymarket:8077006": {
    "platform": "polymarket",
@@ -161,7 +161,7 @@
    "quality": "interpoliert",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.014708"
+   "mark": "0.014000"
   },
   "kalshi:KXBTCD-27JAN0117-T48999.99": {
    "platform": "kalshi",
@@ -181,7 +181,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.630000"
+   "mark": "0.780000"
   },
   "kalshi:KXBTC-27JAN0117-B49750": {
    "platform": "kalshi",
@@ -201,7 +201,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.190000"
+   "mark": "0.260000"
   },
   "kalshi:KXSOLE-27JAN0117-B60": {
    "platform": "kalshi",
@@ -221,7 +221,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.600000"
+   "mark": "0.650000"
   },
   "kalshi:KXXRPD-27JAN0117-T0.7599": {
    "platform": "kalshi",
@@ -241,7 +241,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.123333"
+   "mark": "0.250000"
   },
   "polymarket:8039254": {
    "platform": "polymarket",
@@ -261,7 +261,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.240000"
+   "mark": "0.080000"
   },
   "polymarket:8039306": {
    "platform": "polymarket",
@@ -281,7 +281,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.250000"
+   "mark": "0.090000"
   },
   "kalshi:KXSOLD-27JAN0117-T58.9999": {
    "platform": "kalshi",
@@ -301,7 +301,7 @@
    "quality": "vorlauf",
    "band": "punkt",
    "hedge_cost": 0.0,
-   "mark": "0.090000"
+   "mark": "0.026923"
   }
  }
 }
