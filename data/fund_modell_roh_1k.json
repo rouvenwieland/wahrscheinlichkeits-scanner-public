@@ -1,48 +1,8 @@
 {
  "name": "modell_roh_1k",
  "start": "1000",
- "cash": "1434.64845",
+ "cash": "1470.64845",
  "positions": {
-  "kalshi:KXSOLD-27JAN0117-T61.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-27JAN0117-T61.9999",
-   "ticker": "KXSOLD-27JAN0117-T61.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "28",
-   "cost": "18.6500",
-   "threshold": 61.9999,
-   "settle_time": "2027-01-01T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 61.9999,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
-  },
-  "kalshi:KXSOLD-27JAN0117-T52.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-27JAN0117-T52.9999",
-   "ticker": "KXSOLD-27JAN0117-T52.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "10",
-   "cost": "0.4300",
-   "threshold": 52.9999,
-   "settle_time": "2027-01-01T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 52.9999,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.010000"
-  },
   "polymarket:8057263": {
    "platform": "polymarket",
    "market_id": "8057263",
@@ -61,7 +21,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.004470"
+   "mark": "0.020207"
   },
   "polymarket:8077006": {
    "platform": "polymarket",
@@ -81,27 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.041996"
-  },
-  "kalshi:KXSOLD-27JAN0117-T63.9999": {
-   "platform": "kalshi",
-   "market_id": "KXSOLD-27JAN0117-T63.9999",
-   "ticker": "KXSOLD-27JAN0117-T63.9999",
-   "yes_token": null,
-   "no_token": null,
-   "side": "no",
-   "shares": "8",
-   "cost": "7.4100",
-   "threshold": 63.9999,
-   "settle_time": "2027-01-01T22:00:00Z",
-   "asset": "SOL",
-   "direction": "above",
-   "lower": 63.9999,
-   "upper": null,
-   "quality": "interpoliert",
-   "band": "modell",
-   "hedge_cost": 0.0,
-   "mark": "0.990000"
+   "mark": "0.063020"
   },
   "polymarket:8094031": {
    "platform": "polymarket",
@@ -121,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.130000"
+   "mark": "0.166527"
   }
  }
 }
