@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_1k",
  "start": "1000",
- "cash": "1504.01843",
+ "cash": "1425.64845",
  "positions": {
   "kalshi:KXSOLD-27JAN0117-T61.9999": {
    "platform": "kalshi",
@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.890357"
+   "mark": "0.878229"
   },
   "kalshi:KXSOLD-27JAN0117-T52.9999": {
    "platform": "kalshi",
@@ -61,7 +61,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.073016"
+   "mark": "0.010751"
   },
   "polymarket:8077006": {
    "platform": "polymarket",
@@ -81,7 +81,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.120000"
+   "mark": "0.037463"
   },
   "kalshi:KXSOLD-27JAN0117-T63.9999": {
    "platform": "kalshi",
@@ -101,7 +101,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.950000"
+   "mark": "0.990000"
   },
   "polymarket:8039255": {
    "platform": "polymarket",
@@ -121,7 +121,27 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.800000"
+   "mark": "0.740000"
+  },
+  "polymarket:8094031": {
+   "platform": "polymarket",
+   "market_id": "8094031",
+   "ticker": null,
+   "yes_token": "1252666687541321307087725265464646640291021186390118476297616817376163005696",
+   "no_token": "1252666687541321307087725265464646640291021186390118476297616817376163005697",
+   "side": "no",
+   "shares": "528",
+   "cost": "78.36998",
+   "threshold": 0.7,
+   "settle_time": "2027-01-04T17:00:00Z",
+   "asset": "XRP",
+   "direction": "range",
+   "lower": 0.7,
+   "upper": 0.8,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.084998"
   }
  }
 }
