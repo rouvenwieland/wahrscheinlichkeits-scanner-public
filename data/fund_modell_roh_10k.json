@@ -1,7 +1,7 @@
 {
  "name": "modell_roh_10k",
  "start": "10000",
- "cash": "9148.99011",
+ "cash": "9093.04745",
  "positions": {
   "polymarket:8057263": {
    "platform": "polymarket",
@@ -21,7 +21,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.009288"
+   "mark": "0.004857"
   },
   "polymarket:8077006": {
    "platform": "polymarket",
@@ -41,7 +41,7 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.140586"
+   "mark": "0.130598"
   },
   "polymarket:8094031": {
    "platform": "polymarket",
@@ -61,7 +61,27 @@
    "quality": "interpoliert",
    "band": "modell",
    "hedge_cost": 0.0,
-   "mark": "0.250806"
+   "mark": "0.250956"
+  },
+  "polymarket:8076873": {
+   "platform": "polymarket",
+   "market_id": "8076873",
+   "ticker": null,
+   "yes_token": "1111071924354734329228953741456686586834224118508019147835243509997092471808",
+   "no_token": "1111071924354734329228953741456686586834224118508019147835243509997092471809",
+   "side": "no",
+   "shares": "128",
+   "cost": "55.94266",
+   "threshold": 46000.0,
+   "settle_time": "2027-01-03T17:00:00Z",
+   "asset": "BTC",
+   "direction": "range",
+   "lower": 46000.0,
+   "upper": 48000.0,
+   "quality": "interpoliert",
+   "band": "modell",
+   "hedge_cost": 0.0,
+   "mark": "0.408203"
   }
  }
 }
